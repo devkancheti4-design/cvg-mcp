@@ -1,0 +1,25 @@
+CVG License 1.0
+
+Copyright (c) 2026 Devieswar Kancheti. All rights reserved, except as granted below.
+
+1. Free use. You may install and use this software at no charge for:
+   (a) personal use, study and teaching;
+   (b) non-commercial research;
+   (c) work on an open-source project released under a license approved by the Open Source Initiative;
+   (d) trying it for commercial use, for 30 days from the first install.
+
+2. Commercial use. Any other use by or for a business, including use by its staff or contractors in their work, needs
+   a paid license (see PRICING.md). A paid license covers the number of developers it names, for the term it names.
+
+3. Copies. You may copy this software only unchanged, with this license. You may not sell it, sublicense it, or offer
+   it to others as a hosted service without written permission from the copyright holder.
+
+4. Changes. You may change the software for your own use under sections 1 and 2. The two decision tables in
+   cvg_harness/laws.py may not be published apart from the software.
+
+5. No warranty. The software is provided "as is", without warranty of any kind, express or implied. The copyright
+   holder is not liable for any claim, damages or other liability arising from the software or its use.
+
+6. Ending. If you break these terms, your rights under them end.
+
+live-vector-space, which this software uses, is a separate project under the Apache License 2.0.

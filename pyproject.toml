@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvg-harness"
+dynamic = ["version"]
+description = "An MCP server that answers questions about a Python codebase from the code itself, or hands your model the few pieces that matter."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-CVG-1.0"
+license-files = ["LICENSE"]
+authors = [{name = "Devieswar Kancheti"}]
+dependencies = ["live-vector-space>=0.2.1"]
+keywords = ["llm", "coding agent", "tokens", "context window", "code search", "mcp", "claude code"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development",
+]
+
+[project.urls]
+Homepage = "https://github.com/devkancheti4-design/cvg-mcp"
+
+[project.scripts]
+cvg = "cvg_harness.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "cvg_harness.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
